@@ -1,0 +1,6 @@
+flask
+flask-jwt-extended
+werkzeug
+python-dotenv
+pymongo
+email_validator
